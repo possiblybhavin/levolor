@@ -1,0 +1,319 @@
+[
+  {
+    "handle": 14,
+    "end_handle": null,
+    "type": "service",
+    "uuid": "0000180a-0000-1000-8000-00805f9b34fb"
+  },
+  {
+    "handle": 15,
+    "type": "characteristic",
+    "uuid": "00002a29-0000-1000-8000-00805f9b34fb",
+    "properties": [
+      "read"
+    ],
+    "service_uuid": "0000180a-0000-1000-8000-00805f9b34fb"
+  },
+  {
+    "handle": 17,
+    "type": "characteristic",
+    "uuid": "00002a24-0000-1000-8000-00805f9b34fb",
+    "properties": [
+      "read"
+    ],
+    "service_uuid": "0000180a-0000-1000-8000-00805f9b34fb"
+  },
+  {
+    "handle": 19,
+    "type": "characteristic",
+    "uuid": "00002a25-0000-1000-8000-00805f9b34fb",
+    "properties": [
+      "read"
+    ],
+    "service_uuid": "0000180a-0000-1000-8000-00805f9b34fb"
+  },
+  {
+    "handle": 21,
+    "type": "characteristic",
+    "uuid": "00002a27-0000-1000-8000-00805f9b34fb",
+    "properties": [
+      "read"
+    ],
+    "service_uuid": "0000180a-0000-1000-8000-00805f9b34fb"
+  },
+  {
+    "handle": 23,
+    "type": "characteristic",
+    "uuid": "00002a26-0000-1000-8000-00805f9b34fb",
+    "properties": [
+      "read"
+    ],
+    "service_uuid": "0000180a-0000-1000-8000-00805f9b34fb"
+  },
+  {
+    "handle": 25,
+    "type": "characteristic",
+    "uuid": "00002a28-0000-1000-8000-00805f9b34fb",
+    "properties": [
+      "read"
+    ],
+    "service_uuid": "0000180a-0000-1000-8000-00805f9b34fb"
+  },
+  {
+    "handle": 27,
+    "end_handle": null,
+    "type": "service",
+    "uuid": "0000fe59-0000-1000-8000-00805f9b34fb"
+  },
+  {
+    "handle": 28,
+    "type": "characteristic",
+    "uuid": "8ec90003-f315-4f60-9fb8-838830daea50",
+    "properties": [
+      "indicate",
+      "write"
+    ],
+    "service_uuid": "0000fe59-0000-1000-8000-00805f9b34fb"
+  },
+  {
+    "handle": 30,
+    "type": "descriptor",
+    "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+    "service_uuid": "0000fe59-0000-1000-8000-00805f9b34fb",
+    "characteristic_uuid": "8ec90003-f315-4f60-9fb8-838830daea50"
+  },
+  {
+    "handle": 31,
+    "end_handle": null,
+    "type": "service",
+    "uuid": "ab529100-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 32,
+    "type": "characteristic",
+    "uuid": "ab529101-5310-483a-b4d3-7f1eaa8134a0",
+    "properties": [
+      "read",
+      "write",
+      "notify"
+    ],
+    "service_uuid": "ab529100-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 34,
+    "type": "descriptor",
+    "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+    "service_uuid": "ab529100-5310-483a-b4d3-7f1eaa8134a0",
+    "characteristic_uuid": "ab529101-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 35,
+    "end_handle": null,
+    "type": "service",
+    "uuid": "ab529200-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 36,
+    "type": "characteristic",
+    "uuid": "ab529201-5310-483a-b4d3-7f1eaa8134a0",
+    "properties": [
+      "read",
+      "write"
+    ],
+    "service_uuid": "ab529200-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 38,
+    "type": "characteristic",
+    "uuid": "ab529202-5310-483a-b4d3-7f1eaa8134a0",
+    "properties": [
+      "read",
+      "notify"
+    ],
+    "service_uuid": "ab529200-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 40,
+    "type": "descriptor",
+    "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+    "service_uuid": "ab529200-5310-483a-b4d3-7f1eaa8134a0",
+    "characteristic_uuid": "ab529202-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 41,
+    "end_handle": null,
+    "type": "service",
+    "uuid": "ab529300-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 42,
+    "type": "characteristic",
+    "uuid": "ab529301-5310-483a-b4d3-7f1eaa8134a0",
+    "properties": [
+      "read"
+    ],
+    "service_uuid": "ab529300-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 44,
+    "type": "characteristic",
+    "uuid": "ab529302-5310-483a-b4d3-7f1eaa8134a0",
+    "properties": [
+      "read",
+      "notify"
+    ],
+    "service_uuid": "ab529300-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 46,
+    "type": "descriptor",
+    "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+    "service_uuid": "ab529300-5310-483a-b4d3-7f1eaa8134a0",
+    "characteristic_uuid": "ab529302-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 47,
+    "type": "characteristic",
+    "uuid": "ab529303-5310-483a-b4d3-7f1eaa8134a0",
+    "properties": [
+      "read"
+    ],
+    "service_uuid": "ab529300-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 49,
+    "type": "characteristic",
+    "uuid": "ab529304-5310-483a-b4d3-7f1eaa8134a0",
+    "properties": [
+      "read"
+    ],
+    "service_uuid": "ab529300-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 51,
+    "type": "characteristic",
+    "uuid": "ab529305-5310-483a-b4d3-7f1eaa8134a0",
+    "properties": [
+      "read",
+      "write"
+    ],
+    "service_uuid": "ab529300-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 53,
+    "type": "characteristic",
+    "uuid": "ab529306-5310-483a-b4d3-7f1eaa8134a0",
+    "properties": [
+      "read"
+    ],
+    "service_uuid": "ab529300-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 55,
+    "type": "characteristic",
+    "uuid": "ab529311-5310-483a-b4d3-7f1eaa8134a0",
+    "properties": [
+      "read",
+      "write"
+    ],
+    "service_uuid": "ab529300-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 57,
+    "type": "characteristic",
+    "uuid": "ab529312-5310-483a-b4d3-7f1eaa8134a0",
+    "properties": [
+      "read",
+      "notify"
+    ],
+    "service_uuid": "ab529300-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 59,
+    "type": "descriptor",
+    "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+    "service_uuid": "ab529300-5310-483a-b4d3-7f1eaa8134a0",
+    "characteristic_uuid": "ab529312-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 60,
+    "end_handle": null,
+    "type": "service",
+    "uuid": "ab529400-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 61,
+    "type": "characteristic",
+    "uuid": "ab529401-5310-483a-b4d3-7f1eaa8134a0",
+    "properties": [
+      "read",
+      "write"
+    ],
+    "service_uuid": "ab529400-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 63,
+    "type": "characteristic",
+    "uuid": "ab529402-5310-483a-b4d3-7f1eaa8134a0",
+    "properties": [
+      "read",
+      "notify"
+    ],
+    "service_uuid": "ab529400-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 65,
+    "type": "descriptor",
+    "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+    "service_uuid": "ab529400-5310-483a-b4d3-7f1eaa8134a0",
+    "characteristic_uuid": "ab529402-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 66,
+    "type": "characteristic",
+    "uuid": "ab529403-5310-483a-b4d3-7f1eaa8134a0",
+    "properties": [
+      "read"
+    ],
+    "service_uuid": "ab529400-5310-483a-b4d3-7f1eaa8134a0"
+  },
+  {
+    "handle": 68,
+    "end_handle": null,
+    "type": "service",
+    "uuid": "0000180f-0000-1000-8000-00805f9b34fb"
+  },
+  {
+    "handle": 69,
+    "type": "characteristic",
+    "uuid": "00002a19-0000-1000-8000-00805f9b34fb",
+    "properties": [
+      "read"
+    ],
+    "service_uuid": "0000180f-0000-1000-8000-00805f9b34fb"
+  },
+  {
+    "handle": 71,
+    "end_handle": null,
+    "type": "service",
+    "uuid": "00001805-0000-1000-8000-00805f9b34fb"
+  },
+  {
+    "handle": 72,
+    "type": "characteristic",
+    "uuid": "00002a2b-0000-1000-8000-00805f9b34fb",
+    "properties": [
+      "read",
+      "write",
+      "notify"
+    ],
+    "service_uuid": "00001805-0000-1000-8000-00805f9b34fb"
+  },
+  {
+    "handle": 74,
+    "type": "descriptor",
+    "uuid": "00002902-0000-1000-8000-00805f9b34fb",
+    "service_uuid": "00001805-0000-1000-8000-00805f9b34fb",
+    "characteristic_uuid": "00002a2b-0000-1000-8000-00805f9b34fb"
+  }
+]

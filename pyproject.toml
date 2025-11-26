@@ -1,0 +1,7 @@
+# pyproject.toml
+[project]
+name = "Levolor"
+version = "0.1.0"
+dependencies = [
+  "bleak>=2.0.0",
+]
